@@ -1,113 +1,65 @@
 body {
     background-image: url("Background-Papel.png");
-    background-repeat: no-repeat;
-    background-size: 100%;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 20px;
 }
 
 .hist {
+    max-width: 800px;
+    margin: auto;
     text-align: center;
-    position: absolute;
-    top: 30%;
-    left: 50%;
-    transform: translate(-50%, -50%);
 }
 
 h1 {
     color: green;
-    font-size: 60px;
+    font-size: 48px;
     font-family: "Story Script", sans-serif;
-    font-weight: 400;
-    font-style: normal;
 }
-
 
 p {
-    font-size: 20px;
+    font-size: 22px;
     font-family: "Caveat Brush", cursive;
-    font-weight: 400;
-    font-style: normal;
-}
-
-span.verde {
-    color: rgb(53, 189, 87);
-}
-
-span.foxy {
-    color: rgb(209, 134, 21);
-}
-
-span.solaris {
-    color: rgb(221, 189, 5);
-}
-
-span.noite {
-    color: blueviolet;
-}
-
-span.vilao{
-    color: red;
-}
-
-#botao {
-    width: 130px;
-    height: 50px;
-    border-radius: 50px;
-    background-color: rgb(141, 190, 50);
-    border: transparent;
-    font-size: 25px;
-    color: rgb(255, 255, 255);
-    font-family:monospace;
-    text-align: center;
-    transition: transform 0.2s ease;
-    cursor: pointer;
+    line-height: 1.4;
 }
 
 .containerVoltar {
-    position: absolute;
-    top: 65%;
-    left: 50%;
-    transform: translate(-50%, -50%);    
+    margin-top: 40px;
     display: flex;
+    justify-content: center;
 }
 
-button.botao:hover {
-    transform: scale(1.05);
+#botao {
+    width: 150px;
+    height: 55px;
+    background-color: rgb(141, 190, 50);
+    border: none;
+    border-radius: 50px;
+    font-size: 22px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
 }
 
+#botao:hover {
+    transform: scale(1.07);
+}
+
+/* MOBILE */
 @media (max-width: 600px) {
 
-    body {
-        background-size: cover;     /* melhora em telas pequenas */
-        background-position: center;
-    }
-
-    /* Centralização da história */
-    .hist {
-        top: 35%;
-        width: 90%;
-    }
-
-    /* Título menor */
     h1 {
-        font-size: 36px;
+        font-size: 32px;
     }
 
-    /* Texto menor */
     p {
-        font-size: 16px;
-        line-height: 22px;
+        font-size: 17px;
     }
 
-    /* Botão */
     #botao {
-        width: 110px;
+        width: 120px;
         height: 45px;
-        font-size: 20px;
-    }
-
-    /* Container do botão */
-    .containerVoltar {
-        top: 75%;
-        gap: 20px;
+        font-size: 18px;
     }
 }

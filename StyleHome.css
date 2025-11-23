@@ -5,152 +5,96 @@ body {
     background-attachment: fixed;
     margin: 0;
     padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Imagem do topo */
+#macaco {
+    background-color: transparent;
+    border: none;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+#macaco img {
+    width: 350px;
+    max-width: 80%;
+}
+
+/* Botão Jogar */
+.containerMaior {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+#Maior {
+    width: 260px;
+    max-width: 80%;
+    height: 80px;
+    font-size: 40px;
+    border-radius: 50px;
+    background-color: rgb(141, 190, 50);
+    border: none;
+    color: white;
+    font-family: monospace;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#Maior:hover {
+    transform: scale(1.08);
+}
+
+/* Botões menores */
+.containerMenor {
+    margin-top: 30px;
+    display: flex;
+    gap: 25px;
 }
 
 #Menor {
     width: 130px;
     height: 50px;
-    border: 2px solid rgb(255, 255, 255);
+    border: 2px solid white;
     border-radius: 50px;
     background-color: transparent;
-    font-size: 25px;
-    color: rgb(255, 255, 255);
+    font-size: 22px;
+    color: white;
     font-family: monospace;
-    text-align: center;
-    transition: transform 0.2s ease;
     cursor: pointer;
-
+    transition: 0.2s;
 }
 
-#Maior {
-    width: 250px;
-    height: 80px;
-    border-radius: 50px;
-    border-color: transparent;
-    background-color: rgb(141, 190, 50);
-    font-size: 45px;
-    color: rgb(255, 255, 255);
-    font-family: monospace;
-    transition: transform 0.2s ease;
-    cursor: pointer;
-
+#Menor:hover {
+    transform: scale(1.05);
 }
 
-.containerMaior {
-    position: absolute;
-    top: 55%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-
-}
-
-.containerMenor {
-    position: absolute;
-    top: 80%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    display: flex;
-    gap: 45px;
-
-}
-
-button.Maior:hover {
-    transform: scale(1.1);
-}
-
-button.Menor:hover {
-    transform: scale(1.01);
-}
-
-#macaco {
-    position: absolute;
-    top: 30%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background-color: transparent;
-    border: transparent;
-}
-
+/* Responsivo */
 @media (max-width: 600px) {
-
-    .parte2 {
-        height: 150px;
-    }
 
     #macaco img {
         width: 70%;
-        max-width: 250px;
-    }
-
-    #macaco {
-        display: flex;
-        justify-content: center;
-        width: 100%;
     }
 
     #Maior {
-        font-size: 20px;
-        padding: 12px 20px;
-        width: 80%;
+        font-size: 26px;
+        height: 65px;
     }
 
-    .containerMaior {
-        display: flex;
-        justify-content: center;
-    }
-
-    .Menor {
-        font-size: 16px;
-        padding: 10px 16px;
-        width: 40%;
-        margin: 6px;
+    #Menor {
+        width: 110px;
+        height: 45px;
+        font-size: 18px;
     }
 
     .containerMenor {
-        display: flex;
-        justify-content: center;
+        gap: 15px;
     }
-}
-
-section.containerJogo {
-    position: absolute;
-    top: 155%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background-color: rgba(0, 0, 0, 0.418);
-    width: 90%;
-    height: 70vh;
-    box-shadow: 0px 0px 100px rgb(12, 65, 1);
-}
-
-.ambiente {
-    background-color: rgba(235, 229, 229, 0.856);
-    width: 30%;
-    height: 55vh;
-    position: absolute;
-    top: 10%;
-    left: 15%;
-}
-
-.prota {
-    background-color: rgba(235, 229, 229, 0.856);
-    width: 30%;
-    height: 55vh;
-    position: absolute;
-    top: 10%;
-    left: 55%;
-}
-
-#escritaTitulo {
-    position: absolute;
-    top: 20%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-
-#escritaParagrafo {
-    position: absolute;
-    top: 40%;
-    left: 50%;
-    transform: translate(-50%, -50%);
 }
